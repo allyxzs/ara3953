@@ -1,0 +1,10 @@
+name: ara3953
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Subscription Diary — financial diary of subscriptions & recurring bills with timeline, milestones and monthly retrospective (ARA 3953, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3953:
+    main: src/main.cr
